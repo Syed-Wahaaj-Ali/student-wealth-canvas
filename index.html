@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Student Wealth Canvas</title>
+  <meta name="description" content="A student personal finance dashboard.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Newsreader:wght@500;600&family=Public+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="brand">
+      <h1>The Student Wealth Canvas</h1>
+      <p class="brand-caption">A personal finance dashboard</p>
+    </div>
+    <nav class="site-nav">
+      <a href="#overview">Overview</a>
+      <a href="#budget">Budget</a>
+      <a href="#transactions">Transactions</a>
+    </nav>
+  </header>
+
+  <main class="dashboard">
+
+    <div class="row" id="overview">
+      <article class="card card--wide">
+        <h2 class="card-title">Total Balance</h2>
+        <p class="card-caption">Current semester holdings</p>
+        <p class="hero-amount">$2,847.50</p>
+        <p class="hero-note">+12.4% since last month</p>
+      </article>
+    </div>
+
+    <div class="row">
+      <article class="card">
+        <h2 class="card-title">Savings Goal</h2>
+        <p class="card-caption">New Laptop Fund</p>
+        <div class="stat-row">
+          <span>Progress</span>
+          <span>54%</span>
+        </div>
+        <div class="bar-track">
+          <div class="bar-fill" style="width: 54%;"></div>
+        </div>
+        <p class="goal-figures">$650 of $1,200</p>
+      </article>
+
+      <article class="card">
+        <h2 class="card-title">Monthly Flow</h2>
+        <p class="card-caption">Income vs. expenses</p>
+        <ul class="stat-list">
+          <li>
+            <span class="stat-label">Income</span>
+            <span class="stat-amount stat-amount--up">$1,450.00</span>
+          </li>
+          <li>
+            <span class="stat-label">Expenses</span>
+            <span class="stat-amount stat-amount--down">$980.25</span>
+          </li>
+          <li class="stat-list__net">
+            <span class="stat-label">Net</span>
+            <span class="stat-amount stat-amount--up">$469.75</span>
+          </li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="row" id="budget">
+      <article class="card">
+        <h2 class="card-title">Budget Categories</h2>
+        <p class="card-caption">Spent against monthly limits</p>
+        <ul class="budget-list">
+          <li>
+            <div class="stat-row">
+              <span>Rent Share</span>
+              <span>$450 / $450</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill" style="width: 100%;"></div>
+            </div>
+          </li>
+          <li>
+            <div class="stat-row">
+              <span>Groceries</span>
+              <span>$180 / $220</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill" style="width: 82%;"></div>
+            </div>
+          </li>
+          <li>
+            <div class="stat-row">
+              <span>Transport</span>
+              <span>$60 / $80</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill" style="width: 75%;"></div>
+            </div>
+          </li>
+          <li>
+            <div class="stat-row">
+              <span>Entertainment</span>
+              <span>$95 / $70</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill bar-fill--over" style="width: 100%;"></div>
+            </div>
+          </li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2 class="card-title">Spending Breakdown</h2>
+        <p class="card-caption">Where this month went</p>
+        <ul class="budget-list">
+          <li>
+            <div class="stat-row"><span>Rent</span><span>46%</span></div>
+            <div class="bar-track">
+              <div class="bar-fill" style="width: 46%;"></div>
+            </div>
+          </li>
+          <li>
+            <div class="stat-row"><span>Groceries</span><span>18%</span></div>
+            <div class="bar-track">
+              <div class="bar-fill bar-fill--alt" style="width: 18%;"></div>
+            </div>
+          </li>
+          <li>
+            <div class="stat-row"><span>Textbooks</span><span>12%</span></div>
+            <div class="bar-track">
+              <div class="bar-fill bar-fill--alt" style="width: 12%;"></div>
+            </div>
+          </li>
+          <li>
+            <div class="stat-row"><span>Entertainment</span><span>10%</span></div>
+            <div class="bar-track">
+              <div class="bar-fill bar-fill--over" style="width: 10%;"></div>
+            </div>
+          </li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="row" id="transactions">
+      <article class="card card--wide">
+        <h2 class="card-title">Recent Transactions</h2>
+        <p class="card-caption">Last seven days</p>
+        <ul class="transaction-list">
+          <li>
+            <div class="txn-info">
+              <span class="txn-name">Part-Time Job Payout</span>
+              <span class="txn-meta">Jul 06 &middot; Income</span>
+            </div>
+            <span class="txn-amount txn-amount--up">+$310.00</span>
+          </li>
+          <li>
+            <div class="txn-info">
+              <span class="txn-name">Campus Cafeteria</span>
+              <span class="txn-meta">Jul 07 &middot; Food &amp; Drink</span>
+            </div>
+            <span class="txn-amount">&minus;$4.50</span>
+          </li>
+          <li>
+            <div class="txn-info">
+              <span class="txn-name">Grocery Mart</span>
+              <span class="txn-meta">Jul 04 &middot; Groceries</span>
+            </div>
+            <span class="txn-amount">&minus;$42.30</span>
+          </li>
+          <li>
+            <div class="txn-info">
+              <span class="txn-name">Textbook Rental</span>
+              <span class="txn-meta">Jul 01 &middot; Education</span>
+            </div>
+            <span class="txn-amount">&minus;$38.75</span>
+          </li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="row">
+      <article class="card">
+        <h2 class="card-title">Upcoming Bills</h2>
+        <p class="card-caption">Due this month</p>
+        <ul class="bill-list">
+          <li>
+            <span class="bill-name">Rent (Room Share)</span>
+            <span class="bill-due">Due Jul 15</span>
+            <span class="bill-amount">$450.00</span>
+          </li>
+          <li>
+            <span class="bill-name">Phone Plan</span>
+            <span class="bill-due">Due Jul 18</span>
+            <span class="bill-amount">$22.00</span>
+          </li>
+          <li>
+            <span class="bill-name">Netflix</span>
+            <span class="bill-due">Due Jul 20</span>
+            <span class="bill-amount">$8.49</span>
+          </li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2 class="card-title">Quick Actions</h2>
+        <p class="card-caption">Manage your finances</p>
+        <div class="actions">
+          <button type="button" class="btn btn--primary">Add Expense</button>
+          <button type="button" class="btn">New Savings Goal</button>
+          <button type="button" class="btn">Export Statement</button>
+        </div>
+      </article>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>The Student Wealth Canvas &middot; A personal finance project, 2026</p>
+  </footer>
+
+</body>
+
+</html>
